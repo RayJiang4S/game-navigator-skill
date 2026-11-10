@@ -9,7 +9,7 @@ Game Navigator connects a compatible AI tool to supported games on your Windows 
 
 **What you need:** a Skill-capable AI tool on your computer and a supported game on Windows.
 Install the handbook and local Navigator, sign in, then connect the gaming device. Choose a game trial only
-when you want it: up to three games, five days each. Your AI tool's fees are separate.
+when you want it: up to three games, 30 days each. Your AI tool's fees are separate.
 
 ![From a question to game-aware guidance](assets/journey.svg)
 
@@ -50,7 +50,7 @@ Node.js is needed for this optional CLI route, not for the ordinary setup above.
 Sign in, then say whether the game is on this computer or another Windows PC.
 This computer downloads and installs Play, and it usually connects by itself with no code to copy.
 If it does not connect, or the game is on another Windows PC, send the 6 digits from the install window or the tray.
-The navigation pack downloads only after you agree to its five-day trial. Then open the game and ask.
+The navigation pack downloads only after you agree to its 30-day trial. Then open the game and ask.
 Your AI tool can run on Windows, macOS or supported Linux systems; Play runs on Windows.
 
 ## Ask naturally
@@ -75,7 +75,7 @@ A useful equipment question compares what is on screen, labels saved values as s
 ## Skill, trial and paid access
 
 **The Skill is open source; the product runtime and commercial service are not.**
-An eligible account may choose up to three distinct game packs, each with an independent five-day trial from
+An eligible account may choose up to three distinct game packs, each with an independent 30-day trial from
 activation. Every trial choice requires your confirmation; uninstalling does not reset it.
 Afterward, use a subscription for the supported catalog or purchase permanent access to an individual pack,
 where purchasing is available. Existing entitlements work regardless of the installation entrance.

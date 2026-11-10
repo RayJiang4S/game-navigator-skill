@@ -8,7 +8,7 @@
 [English](README.md) · [看看已支持的游戏](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-zh)
 
 **开始前需要：**电脑上能使用 Skill 的 AI 工具，以及 Windows 上的已支持游戏。
-安装 Skill 和本地领航端，登录后连接游戏设备。想试哪款再确认领取：最多 3 款，每款 5 天。
+安装 Skill 和本地领航端，登录后连接游戏设备。想试哪款再确认领取：最多 3 款，每款 30 天。
 你使用的 AI 工具费用另行计算。
 
 ![从提问到结合游戏情境的领航](assets/journey.svg)
@@ -50,7 +50,7 @@ npx skills add RayJiang4S/game-navigator-skill --skill game-navigator
 登录后，告诉领航师游戏在这台电脑，还是在另一台 Windows。
 这台电脑会下载并安装游戏端；装好后通常会自动连上，你不需要抄配对码。
 如果没有自动连上，或者游戏在另一台 Windows，把安装窗口或托盘里的 6 位数字发回对话。
-你同意这款游戏领航包的 5 天试用之后，才会下载这一款领航包。然后打开游戏，直接开口。
+你同意这款游戏领航包的 30 天试用之后，才会下载这一款领航包。然后打开游戏，直接开口。
 AI 工具所在的领航端支持 Windows、macOS 和受支持的 Linux；游戏端目前运行于 Windows。
 
 ## 直接这样问
@@ -75,7 +75,7 @@ AI 工具所在的领航端支持 Windows、macOS 和受支持的 Linux；游戏
 ## 免费 Skill，不等于免费开放全部功能
 
 **这里的 Skill 开源；核心程序和商业服务仍然闭源。**
-符合条件的账号最多可以选择 3 款不同游戏，每款从领取时开始独立试用 5 天。
+符合条件的账号最多可以选择 3 款不同游戏，每款从领取时开始独立试用 30 天。
 每次启用试用都需要你确认，删除重装不会重新计算。
 之后可通过订阅使用已支持目录，或在开放购买时单独购买某款游戏的永久权限。
 已有权益的用户直接使用，不因更换安装入口重新试用或购买。
