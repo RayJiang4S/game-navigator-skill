@@ -39,8 +39,8 @@ After the player names one plan:
 - `--pack-id` is required only for `pack-permanent`; catalog plans cover every game, so the Server ignores it there.
 
 - Always pass `--open`. If `browserOpened=true`, say the payment page opened in their browser. Otherwise (remote,
-  headless or another device) give `purchase.checkoutUrl`, and also `purchase.shortUrl` with `purchase.userCode` for
-  typing on a phone or another computer. The link works once, in one browser, for about 15 minutes.
+  headless, a cloud display, or another device) give `purchase.checkoutUrl`, and also `purchase.shortUrl` with `purchase.userCode` for
+  typing on a phone or another computer. A display variable on a cloud host is not the player's screen. The link works once, in one browser, for about 15 minutes.
 - The player pays on the provider's page. Never ask for card numbers, passwords, or verification codes in the chat.
 - `outcome=pending-other`: a different plan is already in progress. Ask whether that one was paid. Only after a clear
   "not paid" run `purchase start ... --replace`. Asking for the same plan again simply refreshes its link.
