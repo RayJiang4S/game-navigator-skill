@@ -1,11 +1,11 @@
 # Game Navigator
 
-### Bring your usual AI tool along for the adventure.
+### Let your AI companion join you on the journey.
 
 Find your way, plan equipment and skills, weigh a difficult choice, and remember the places worth returning to.
-Game Navigator connects a compatible AI tool to supported games on your Windows PC or handheld.
+Game Navigator connects your personal AI assistant to supported games on your Windows PC or handheld.
 
-[简体中文](README.zh-CN.md) · [Explore supported games](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-en)
+[简体中文](README.zh-CN.md) · [Setup guide](https://gamenavigator.raycraftlab.com/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-en) · [29 supported games & examples](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-en) · [Product overview](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-en)
 
 **What you need:** a Skill-capable AI tool on your computer and a supported game on Windows.
 Install the handbook and local Navigator, sign in, then connect the gaming device. Choose a game trial only
@@ -112,8 +112,14 @@ See [security and trust boundaries](SECURITY.md) for details and private reporti
 
 ## Feedback and updates
 
-For help, tell your installed Navigator what went wrong, or use the
-[official contact page](https://gamenavigator.raycraftlab.com/contact?lang=en).
+Feedback is welcome across the entire experience—not only setup, sign-in, or connecting your Windows gaming PC,
+but also gameplay questions, reading boundaries, spoiler comfort, or anything that feels rough while playing:
+
+- **In your AI chat:** tell your installed Navigator to send feedback directly to the author (saves, screenshots, and credentials are never uploaded);
+- **Email or contact page:** write to `support@raycraftlab.com` or use the [official contact page](https://gamenavigator.raycraftlab.com/contact?lang=en).
+
+**Public Beta thank-you (adopted feedback, not a giveaway):** when a real bug report or improvement suggestion is adopted, the author manually grants long-term access to that game pack; major bug findings or key product improvements receive long-term access to the full supported catalog. Neither uses up your three independent 30-day trials.
+
 GitHub Issues are public: do not attach saves, screenshots with personal information, credentials or payment details.
 You can request a game through the product page without installing it.
 
