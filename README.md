@@ -13,6 +13,8 @@ when you want it: up to three games, 30 days each. Your AI tool's fees are separ
 
 ![From a question to game-aware guidance](assets/journey.svg)
 
+**Live gameplay demos (real capture):** [CRPG party, equipment & save review (YouTube, 6-language captions)](https://youtu.be/o7Iml_B5-Rg) · [JRPG chapter progress, chests & no-spoiler check (YouTube)](https://youtu.be/SYdsxl1lnl0) · [Browse all 29 supported games & examples](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-en)
+
 ## Start here
 
 Copy this message into **Codex, Cursor, or Claude Code** on your computer:

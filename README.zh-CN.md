@@ -13,6 +13,8 @@
 
 ![从提问到结合游戏情境的领航](assets/journey.svg)
 
+**实机演示视频（真机录屏）：**[深度存档·队伍装备与营地箱核对实录（B站）](https://www.bilibili.com/video/BV14s12zrELk/) · [主线进度·已访地图宝箱与不剧透核对实录（B站）](https://www.bilibili.com/video/BV18U1MzrERf/) · [查看 29 款支持游戏与官网直嵌案例](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-zh)
+
 ## 开始使用
 
 把下面这段话复制给电脑上正在使用的 **WorkBuddy、Codex、Cursor 或 Claude Code**：
