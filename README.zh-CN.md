@@ -5,7 +5,7 @@
 找路、规划装备与技能、理解难选的分支，也记住那些值得以后回来的地方。
 游戏领航师把你已有的 AI 助理连接到 Windows 电脑或掌机上正在玩的已支持游戏。
 
-[English](README.md) · [3 分钟开始指引](https://gamenavigator.raycraftlab.com/zh-cn/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-zh) · [29 款支持游戏与案例](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-zh) · [产品主页](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-zh)
+[English](README.md) · [3 分钟开始指引](https://gamenavigator.raycraftlab.com/zh-cn/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-zh) · [29 款支持游戏与案例](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-zh) · [产品主页](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-zh) · [Discord 社区](https://discord.gg/dQ8a4suhxj)
 
 **开始前需要：**电脑上能使用 Skill 的 AI 工具，以及 Windows 上的已支持游戏。
 安装 Skill 和本地领航端，登录后连接游戏设备。想试哪款再确认领取：最多 3 款，每款 30 天。
@@ -113,6 +113,7 @@ GitHub 和目录里的包是可阅读的使用手册，不是读取游戏的程�
 无论是在安装、登录、连接 Windows 游戏电脑阶段，还是**实际进游戏游玩时**觉得哪句回答别扭、读取边界不顺手、剧透尺度不舒服或有更好的优化想法，都欢迎直接告诉作者：
 
 - **直接在 AI 对话里反馈**：装好后在对话里直接跟你的 AI 伙伴说一声“帮我把这个体验问题反馈给作者”即可直达（不会上传存档、截图或凭据）；
+- **Discord 社区**：加入 [Game Navigator 官方 Discord](https://discord.gg/dQ8a4suhxj) 交流体验、许愿新游戏或讨论合作；
 - **邮件或联系页**：发送邮件至 `support@raycraftlab.com`，或使用[官方联系页](https://gamenavigator.raycraftlab.com/contact?lang=zh-CN)。
 
 **公开 Beta 反馈答谢（只谢真反馈，不搞抽奖）：**凡是提交的问题或优化建议被采纳，作者会通过人工授权为你的账号开通**对应单款游戏的长期使用权**；若帮忙定位重大问题或提供关键改进贡献，则开通**全目录长期使用权**（均不占用原有 3 款 30 天自助试用名额）。
