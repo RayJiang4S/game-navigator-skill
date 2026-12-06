@@ -22,6 +22,7 @@ Commands use `GN="${GAMENAVIGATOR_CLI:-game-navigator}"`. A nonzero exit is a re
 "$GN" login --wait --id LOGIN_ID --pretty
 "$GN" me --pretty
 "$GN" account --pretty
+"$GN" send-play-link --pretty
 "$GN" logout --pretty
 "$GN" feedback --category game-request --game-title "某款游戏" --message "希望加上这款游戏" --pretty
 "$GN" feedback --category breakage --game-id steam:GAME_ID --message "这里读不到" --pretty
@@ -38,7 +39,7 @@ Do not log in during the install command. On the first conversation, if `journey
 
 `account --pretty` returns the management URL (about five minutes, single-use) for email, login bind/unbind, session revoke, or cloud-account deletion. Do not ask for a code or credential in chat. Cloud-account deletion is not local SQLite deletion.
 
-A cloud-registered pairing code expires in about ten minutes. After a successful pair the Connector stores the LAN address and a platform-protected Play credential and talks to Play directly. The server does not relay frames. An already configured private mesh can carry that pinned-TLS path. Never expose the Play port publicly. Do not use `pack-access-request` as a purchase substitute.
+A cloud-registered pairing code expires in about ten minutes. After a successful pair the Connector stores candidate LAN/mesh endpoints, a platform-protected Play credential, and a Zero-Knowledge end-to-end encrypted relay binding (`local`/`lan`/`mesh` direct first, automatic failover to encrypted relay when across networks). Server only forwards ciphertext in memory and never sees frames or saves. An already configured private mesh can carry the pinned-TLS path. Never expose the Play port publicly. Do not use `pack-access-request` as a purchase substitute.
 
 ## Purchase
 
