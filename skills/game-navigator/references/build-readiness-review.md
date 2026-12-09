@@ -14,10 +14,16 @@ Use this workflow whenever the player wants to reassess the current build after 
    under `game`. Do not make another context/frame request just to reconstruct the same observation.
 
 Only `frameCurrent=true` makes the returned local `frameArtifacts` usable as this observation's
-screen. Open the image before reading visible values. An image identifies only what is visible;
-it never proves off-screen equipment, hidden enemy state or that a saved checkpoint is active.
-Failed, missing, mismatched or aged frames remain unknown. This command does not replay offline
-images; offline preparation may instead use the explicitly stale `game-context` checkpoint.
+screen. Open the image before reading visible values. Evidence precedence is: verified fresh
+live source > visibly observed fields on a current fresh screen (`frameCurrent=true` or a
+newly shared gameplay screenshot) > stale checkpoint/save > historical cache. When a current
+fresh screen visibly shows a newer level, equipped weapon/gear, visible item, or resource than
+an older checkpoint, use the visible value for this answer and note the delta from the last save
+without inferring off-screen completeness or rewriting saved checkpoint facts. An image
+identifies only what is visible; it never proves off-screen equipment, hidden enemy state or
+that a saved checkpoint is active. Failed, missing, mismatched or aged frames remain unknown.
+This command does not replay offline images; offline preparation may instead use the explicitly
+stale `game-context` checkpoint.
 
 For checkpoint-only areas an autosave is sufficient; do not require a manual save. Eligible live facts can cover unsaved changes without a save. Use the product's reviewed sensor output, never ad-hoc memory inspection, save writes, or input automation.
 
@@ -70,6 +76,6 @@ For each change, name the character, slot/menu, current value, target value, rea
 
 ## Bounded fallback and verification
 
-Use at most one deliberate overview screen per missing area, such as the full equipment, skill, roster, or shop list. Do not ask the player to highlight every item. Keep transient ownership and loadouts in SQLite only.
+Use at most one deliberate overview screen per missing area, such as the full equipment, skill, roster, or shop list. Do not ask the player to highlight every item. Screen-only observations stay in the current conversation context and are not written back into SQLite `state_facts` (verified sensor reads refresh `state_facts` on the next autosave or manual save; confirmed build choices go to `decisions`). Keep verified transient ownership and loadouts in SQLite only via reviewed sensor reads.
 
 After the player applies changes, rerun `readiness` and verify the resulting state diff from eligible current evidence. Ask for one normal save when convenient only for changes that the available reader observes through checkpoints. Do not claim a selection is applied merely because it was recommended, briefly highlighted, or remains in an offline cache. Keep unverified areas unknown. The review does not imply that story progression must immediately follow.

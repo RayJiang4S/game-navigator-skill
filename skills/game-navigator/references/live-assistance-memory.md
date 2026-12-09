@@ -17,7 +17,7 @@ Reuse this context across consecutive follow-ups while the game, BuildID, foregr
 
 | Discovery | Destination | Persistence rule |
 |---|---|---|
-| Current pixels, transient menu selection, ordinary translated prose | none | Answer and discard; keep only normal snapshot retention. |
+| Current pixels, unsaved visible screen changes newer than a stale checkpoint (such as a newly acquired/equipped weapon or level-up visible on screen), transient menu selection, ordinary translated prose | none | Use in the current conversation and discard; do NOT write back into SQLite `state_facts` (avoids phantom state if the player reloads without saving; persist confirmed build/route choices via `decisions`). Keep only normal snapshot retention. |
 | Future action with a recognizable trigger | `bookmarks` | Persist when useful and not already tracked reliably by the game. |
 | User's important build, purchase, story, or accessibility choice | `decisions` | Persist the choice and rationale only when confirmed or actually adopted. |
 | Reusable game claim from a source or experiment | knowledge claim/evidence | Keep provenance, build applicability, confidence, and conflicts. |
