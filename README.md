@@ -5,7 +5,7 @@
 Find your way, plan equipment and skills, weigh a difficult choice, and remember the places worth returning to.
 Game Navigator connects your personal AI assistant to supported games on your Windows PC or handheld.
 
-[简体中文](README.zh-CN.md) · [Setup guide](https://gamenavigator.raycraftlab.com/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-en) · [29 supported games & examples](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-en) · [Product overview](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-en) · [Discord community](https://discord.gg/dQ8a4suhxj)
+[简体中文](README.zh-CN.md) · [Setup guide](https://gamenavigator.raycraftlab.com/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-en) · [29 supported Steam games (14 deep read-only save + screen, expanding)](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-en) · [Live capabilities (llms.txt)](https://gamenavigator.raycraftlab.com/llms.txt) · [Product overview](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-en) · [Discord community](https://discord.gg/dQ8a4suhxj)
 
 **What you need:** a Skill-capable AI tool on your computer and a supported game on Windows.
 Install the handbook and local Navigator, sign in, then connect the gaming device. Choose a game trial only
@@ -13,7 +13,7 @@ when you want it: up to three games, 30 days each. Your AI tool's fees are separ
 
 ![From a question to game-aware guidance](assets/journey.svg)
 
-**Live gameplay demos (real capture):** [CRPG party, equipment & save review (YouTube, 6-language captions)](https://youtu.be/o7Iml_B5-Rg) · [JRPG chapter progress, chests & no-spoiler check (YouTube)](https://youtu.be/SYdsxl1lnl0) · [Browse all 29 supported games & examples](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-en)
+**Live gameplay demos (real capture):** [CRPG party, equipment & save review (YouTube, 6-language captions)](https://youtu.be/o7Iml_B5-Rg) · [JRPG chapter progress, chests & no-spoiler check (YouTube)](https://youtu.be/SYdsxl1lnl0) · [Browse all 29 supported games (14 deep-save + screen) & examples](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-en)
 
 ## Start here
 
@@ -51,7 +51,7 @@ Node.js is needed for this optional CLI route, not for the ordinary setup above.
 
 Sign in, then say whether the game is on this computer or another Windows PC.
 This computer downloads and installs Play, and it usually connects by itself with no code to copy.
-If it does not connect, or the game is on another Windows PC, send the 6 digits from the install window or the tray: Navigator tries local/LAN direct first (saving relay traffic on the same network) and falls back automatically to a Zero-Knowledge E2E encrypted relay across networks—no extra VPN or manual port setup required. Play also registers a user-level startup task so it relaunches after reboot on both classic desktop and handheld full-screen shells.
+If it does not connect, or the game is on another Windows PC, send the 6 digits from the install window or the tray.
 The navigation pack downloads only after you agree to its 30-day trial. Then open the game and ask.
 Your AI tool can run on Windows, macOS or supported Linux systems; Play runs on Windows.
 
@@ -68,7 +68,7 @@ some state comes from the current screen, some from saves, and some from optiona
 
 ### Ask about the screen in front of you
 
-Plan around the skill, equipment, and recipe screens the player can open. A reviewed save can supply the saved level, available skill points, and experience. A visible screen can be discussed before saving—and when the current visible screen clearly shows newer equipped gear, level, or visible items than an older save, Navigator prefers those visible screen fields for the current answer without rewriting saved checkpoint facts. Off-screen equipment, quest variables, and unsaved internal changes are not fully readable. No save editor or research toolkit is installed.
+Plan around the skill, equipment, and recipe screens the player can open. A reviewed save can supply the saved level, available skill points, and experience. A visible screen can be discussed before saving. Off-screen equipment, quest variables, and unsaved internal changes are not fully readable. No save editor or research toolkit is installed.
 The [product page](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=capabilities-en)
 is the source of current per-game support, including version-specific limits.
 

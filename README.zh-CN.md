@@ -5,7 +5,7 @@
 找路、规划装备与技能、理解难选的分支，也记住那些值得以后回来的地方。
 游戏领航师把你已有的 AI 助理连接到 Windows 电脑或掌机上正在玩的已支持游戏。
 
-[English](README.md) · [3 分钟开始指引](https://gamenavigator.raycraftlab.com/zh-cn/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-zh) · [29 款支持游戏与案例](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-zh) · [产品主页](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-zh) · [Discord 社区](https://discord.gg/dQ8a4suhxj)
+[English](README.md) · [3 分钟开始指引](https://gamenavigator.raycraftlab.com/zh-cn/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-zh) · [29 款支持 Steam 游戏（含 14 款深度只读存档 + 当前画面，持续深化中）](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-zh) · [实时能力清单（llms.txt）](https://gamenavigator.raycraftlab.com/llms.txt) · [产品主页](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-zh) · [Discord 社区](https://discord.gg/dQ8a4suhxj)
 
 **开始前需要：**电脑上能使用 Skill 的 AI 工具，以及 Windows 上的已支持游戏。
 安装 Skill 和本地领航端，登录后连接游戏设备。想试哪款再确认领取：最多 3 款，每款 30 天。
@@ -13,7 +13,7 @@
 
 ![从提问到结合游戏情境的领航](assets/journey.svg)
 
-**实机演示视频（真机录屏）：**[深度存档·队伍装备与营地箱核对实录（B站）](https://www.bilibili.com/video/BV14s12zrELk/) · [主线进度·已访地图宝箱与不剧透核对实录（B站）](https://www.bilibili.com/video/BV18U1MzrERf/) · [查看 29 款支持游戏与官网直嵌案例](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-zh)
+**实机演示视频（真机录屏）：**[深度存档·队伍装备与营地箱核对实录（B站）](https://www.bilibili.com/video/BV14s12zrELk/) · [主线进度·已访地图宝箱与不剧透核对实录（B站）](https://www.bilibili.com/video/BV18U1MzrERf/) · [查看全部 29 款支持游戏（14 款深度存档 + 画面）与官网案例](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-zh)
 
 ## 开始使用
 
@@ -51,7 +51,7 @@ npx skills add RayJiang4S/game-navigator-skill --skill game-navigator
 
 登录后，告诉领航师游戏在这台电脑，还是在另一台 Windows。
 这台电脑会下载并安装游戏端；装好后通常会自动连上，你不需要抄配对码。
-如果没有自动连上，或者游戏在另一台 Windows，把安装窗口或托盘里的 6 位数字发回对话：同局域网默认先走本地/局域网直连，跨网络则自动切到零知识端到端加密中继，无需额外装组网软件或配端口；游戏端同时会在当前用户下配置重启自启（兼容桌面与掌机全屏模式）。
+如果没有自动连上，或者游戏在另一台 Windows，把安装窗口或托盘里的 6 位数字发回对话。
 你同意这款游戏领航包的 30 天试用之后，才会下载这一款领航包。然后打开游戏，直接开口。
 AI 工具所在的领航端支持 Windows、macOS 和受支持的 Linux；游戏端目前运行于 Windows。
 
@@ -68,7 +68,7 @@ AI 工具所在的领航端支持 Windows、macOS 和受支持的 Linux；游戏
 
 ### 先问眼前这一屏
 
-围绕玩家能打开的技能、装备和配方页面来商量。经过验证的存档可以提供保存时的等级、可用技能点和经验。不存档也能针对眼前画面提问——当当前有效画面清晰显示出比滞后存档更新的装备、等级或可见物品时，领航师会以可见画面为准来回答并说明差异，同时不会把未保存状态误写入存档记录。未展示的装备、任务变量和未保存的内部变化，目前不能完整读取。不会安装存档编辑器或研究工具。
+围绕玩家能打开的技能、装备和配方页面来商量。经过验证的存档可以提供保存时的等级、可用技能点和经验。不存档也能针对眼前画面提问。未展示的装备、任务变量和未保存的内部变化，目前不能完整读取。不会安装存档编辑器或研究工具。
 [产品页](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=capabilities-zh)
 持续更新各游戏的实际能力与版本范围。
 
