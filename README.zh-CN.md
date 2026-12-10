@@ -5,7 +5,7 @@
 找路、规划装备与技能、理解难选的分支，也记住那些值得以后回来的地方。
 游戏领航师把你已有的 AI 助理连接到 Windows 电脑或掌机上正在玩的已支持游戏。
 
-[English](README.md) · [3 分钟开始指引](https://gamenavigator.raycraftlab.com/zh-cn/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-zh) · [29 款支持 Steam 游戏（含 19 款深度只读存档 + 当前画面，持续深化中）](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-zh) · [实时能力清单（llms.txt）](https://gamenavigator.raycraftlab.com/llms.txt) · [产品主页](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-zh) · [Discord 社区](https://discord.gg/dQ8a4suhxj)
+[English](README.md) · [3 分钟开始指引](https://gamenavigator.raycraftlab.com/zh-cn/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-zh) · [29 款支持 Steam 游戏（含 20 款深度只读存档 + 当前画面，持续深化中）](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-zh) · [实时能力清单（llms.txt）](https://gamenavigator.raycraftlab.com/llms.txt) · [产品主页](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-zh) · [Discord 社区](https://discord.gg/dQ8a4suhxj)
 
 **开始前需要：**电脑上能使用 Skill 的 AI 工具，以及 Windows 上的已支持游戏。
 安装 Skill 和本地领航端，登录后连接游戏设备。想试哪款再确认领取：最多 3 款，每款 30 天。
@@ -13,7 +13,7 @@
 
 ![从提问到结合游戏情境的领航](assets/journey.svg)
 
-**实机演示视频（真机录屏）：**[深度存档·队伍装备与营地箱核对实录（B站）](https://www.bilibili.com/video/BV14s12zrELk/) · [主线进度·已访地图宝箱与不剧透核对实录（B站）](https://www.bilibili.com/video/BV18U1MzrERf/) · [查看全部 29 款支持游戏（19 款深度存档 + 画面）与官网案例](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-zh)
+**实机演示视频（真机录屏）：**[深度存档·队伍装备与营地箱核对实录（B站）](https://www.bilibili.com/video/BV14s12zrELk/) · [主线进度·已访地图宝箱与不剧透核对实录（B站）](https://www.bilibili.com/video/BV18U1MzrERf/) · [查看全部 29 款支持游戏（20 款深度存档 + 画面）与官网案例](https://gamenavigator.raycraftlab.com/zh-cn/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-zh)
 
 ## 开始使用
 
