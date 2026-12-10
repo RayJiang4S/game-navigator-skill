@@ -5,7 +5,7 @@
 Find your way, plan equipment and skills, weigh a difficult choice, and remember the places worth returning to.
 Game Navigator connects your personal AI assistant to supported games on your Windows PC or handheld.
 
-[简体中文](README.zh-CN.md) · [Setup guide](https://gamenavigator.raycraftlab.com/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-en) · [29 supported Steam games (16 deep read-only save + screen, expanding)](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-en) · [Live capabilities (llms.txt)](https://gamenavigator.raycraftlab.com/llms.txt) · [Product overview](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-en) · [Discord community](https://discord.gg/dQ8a4suhxj)
+[简体中文](README.zh-CN.md) · [Setup guide](https://gamenavigator.raycraftlab.com/start?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=start-en) · [29 supported Steam games (17 deep read-only save + screen, expanding)](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=games-en) · [Live capabilities (llms.txt)](https://gamenavigator.raycraftlab.com/llms.txt) · [Product overview](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=readme-en) · [Discord community](https://discord.gg/dQ8a4suhxj)
 
 **What you need:** a Skill-capable AI tool on your computer and a supported game on Windows.
 Install the handbook and local Navigator, sign in, then connect the gaming device. Choose a game trial only
@@ -13,7 +13,7 @@ when you want it: up to three games, 30 days each. Your AI tool's fees are separ
 
 ![From a question to game-aware guidance](assets/journey.svg)
 
-**Live gameplay demos (real capture):** [CRPG party, equipment & save review (YouTube, 6-language captions)](https://youtu.be/o7Iml_B5-Rg) · [JRPG chapter progress, chests & no-spoiler check (YouTube)](https://youtu.be/SYdsxl1lnl0) · [Browse all 29 supported games (16 deep-save + screen) & examples](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-en)
+**Live gameplay demos (real capture):** [CRPG party, equipment & save review (YouTube, 6-language captions)](https://youtu.be/o7Iml_B5-Rg) · [JRPG chapter progress, chests & no-spoiler check (YouTube)](https://youtu.be/SYdsxl1lnl0) · [Browse all 29 supported games (17 deep-save + screen) & examples](https://gamenavigator.raycraftlab.com/games?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=demos-en)
 
 ## Start here
 
