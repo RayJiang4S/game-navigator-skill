@@ -4,6 +4,9 @@ Commands use `GN="${GAMENAVIGATOR_CLI:-game-navigator}"`. A nonzero exit is a re
 
 ## Status and identity
 
+- `status` never consumes a notice. If `journey` reports `unlockPassNotice.shouldMentionOnce=true`, answer fully before one warm closing sentence with the new Game Unlock Pass count (`unlockPassNotice.availableCount`). Never repeat it unprompted.
+- With `packGuard.unlockPassBalance > 0`, include permanent unlock alongside trial and purchase options. Only explicit approval for that game permits `"$GN" packs redeem-pass --pack-id <PACK_ID> --confirm`. On success recheck access before installing.
+
 ```bash
 "$GN" journey --pretty
 "$GN" journey --game-id steam:GAME_ID --pretty

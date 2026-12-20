@@ -1,5 +1,7 @@
 # Purchase inside the conversation
 
+When `packGuard.unlockPassBalance > 0`, offer a Game Unlock Pass with the available trials and purchases. Confirm the exact game and explain that one pass unlocks it permanently, even during temporary access, with no refund. Only after explicit approval run `"$GN" packs redeem-pass --pack-id <PACK_ID> --confirm`. Recheck access after success. Never spend a second pass to retry an uncertain result.
+
 Use this when the pack guard returns `access-required`, when `packs install`/`activate` is refused for access, or
 when the player asks about plans, renewal, expiry or refunds. Every price, saving, reason and sentence comes from the
 Connector's Server response. Never quote a price, discount or policy from memory, and never invent a plan the
@@ -19,7 +21,7 @@ numbers, dates or conditions.
   avoid a double charge). A single-game purchase is still allowed if offered.
 - `trial-available`: offer the trial first and follow the normal trial confirmation (`packs install --confirm`).
   Do not show prices unless the player asks.
-- `purchasable=false`: say `notPurchasableMessage` and stop. It is a real next step (trial, or the inviter/admin
+- `purchasable=false`: say `notPurchasableMessage` and stop checkout. A returned pass remains available. It is a real next step (trial, or the inviter/admin
   path), not a dead end; do not look for another way to buy.
 - `purchasable=true`: list the `available` offers in the returned order: subscriptions first with `perMonthDisplay`
   and `savingsNote`, then time cards (one-time, Alipay), then the single-pack option if present. Add the `guidance`
