@@ -17,7 +17,7 @@
 
 ## 开始使用
 
-把下面这段话复制给电脑上正在使用的 **WorkBuddy、Codex、Cursor 或 Claude Code**：
+把下面这段话复制给正在使用的 **WorkBuddy、Claude Code、Codex、Antigravity、Cursor、Gemini CLI、OpenClaw、Muse、OpenCode、Windsurf、OpenAI Dots** 或其他兼容 `SKILL.md` 的 AI 助手：
 
 ```text
 请帮我安装官方游戏领航师 Skill 和领航端。
@@ -27,7 +27,7 @@ macOS 或 Linux 使用 https://gamenavigator.raycraftlab.com/install.sh。
 启用任何游戏的试用前，请先问我。
 ```
 
-AI 工具需要支持 Skill，并能在本机执行安装。如果它不能安装软件，先打开
+AI 工具需要支持 `SKILL.md` / `.agents/skills`，并能执行安装命令（同时兼容 **GitHub Copilot、Cline、Trae、Grok Bot** 等本地或云端助手——云端/跨网助手可通过内置零知识加密中继连接）。如果它不能安装软件，先打开
 [产品页](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=install-zh)，按页面引导开始。
 你不需要自己把命令搬到另一台掌机的终端里执行。
 

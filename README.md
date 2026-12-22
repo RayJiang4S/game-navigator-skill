@@ -17,7 +17,7 @@ when you want it: up to three games, 30 days each. Your AI tool's fees are separ
 
 ## Start here
 
-Copy this message into **Codex, Cursor, or Claude Code** on your computer:
+Copy this message into **Claude Code, Codex, Antigravity, Cursor, Gemini CLI, OpenClaw, Muse, OpenCode, Windsurf, OpenAI Dots**, or any `SKILL.md`-compatible AI assistant:
 
 ```text
 Please install the official Game Navigator Skill and Navigator for me.
@@ -27,7 +27,7 @@ Inspect the installer before running it, then guide me through sign-in and conne
 Do not activate a game trial without asking me first.
 ```
 
-Your AI tool needs access to local installation tools and Skills. If it cannot install software,
+Your AI tool needs access to Skills plus local or cloud-sandbox shell execution and HTTPS access (also works with **GitHub Copilot, Cline, Trae, Grok Bot**, and other `.agents/skills` hosts — cloud/remote agents connect via the built-in zero-knowledge encrypted relay). If your tool cannot install software,
 [open the product page](https://gamenavigator.raycraftlab.com/?utm_source=github&utm_medium=repository&utm_campaign=skill-launch&utm_content=install-en) for the supported setup path.
 
 Already installing Skills directly from GitHub? The Skill is in [`skills/game-navigator`](skills/game-navigator).
