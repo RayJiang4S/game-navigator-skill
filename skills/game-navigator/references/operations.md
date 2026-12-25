@@ -81,7 +81,7 @@ Offer codes come only from `purchase options`. `start` returns one same-origin `
 
 `framePath` is the local image (`--frame-out` when given; a directory keeps the file name). If no frame was captured, `framePath` is null and `frameUnavailableReason` says why. When the warning is “The game window surface was empty, so only the game-window region of the monitor image was kept.”, read that image. When it is “The captured frame was black, so the screen was not read,” say so and ask again once the scene is visible. Do not invent a display-mode change.
 
-Inspect `available`, `unavailableReason`, `decisionPolicy`, `missingCapabilities`, `warnings`, `stateStale`, and `activeBookmarks` before advising.
+Inspect `available`, `unavailableReason`, `decisionPolicy`, `missingCapabilities`, `warnings`, `stateStale`, and `activeBookmarks` before advising. If `unavailableReason` is `no-supported-foreground-game` or `packs guard` / `snapshot` reports `no-game`, stop calling capture commands in a loop: Play is connected (`play-reachable`), simply no supported game window is in the foreground yet—do not say "unsupported" or expose internal codes; guide the player to launch or focus the game, switch back from same-PC chat if alt-tabbed, or name the game (general help, compatibility check, or user-confirmed Steam launch).
 
 ## Game Navigation Packs
 
